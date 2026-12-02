@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Clock</string>
+    <string name="widget_name">Glass Clock</string>
+    <string name="widget_description">A big, resizable clock with a see-through glass look.</string>
+</resources>
